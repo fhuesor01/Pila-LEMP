@@ -1532,7 +1532,6 @@ El escaneo de después seguía mostrando la versión de Nginx, el `readme.html`,
 - Comando `openssl req`: [https://docs.openssl.org/3.0/man1/openssl-req/](https://docs.openssl.org/3.0/man1/openssl-req/)
 - Plugin Limit Login Attempts Reloaded: [https://wordpress.org/plugins/limit-login-attempts-reloaded/](https://wordpress.org/plugins/limit-login-attempts-reloaded/)
 - Plugin Classic Widgets: [https://wordpress.org/plugins/classic-widgets/](https://wordpress.org/plugins/classic-widgets/)
-- Repositorios de referencia de compañeros: [https://github.com/cblancos08/Pila-Lemp](https://github.com/cblancos08/Pila-Lemp) y [https://github.com/asanchezl9/Pila-LEMP](https://github.com/asanchezl9/Pila-LEMP)
 - Uso de herramientas de IA: Claude, para resolver los problemas que nos fueron saliendo durante el despliegue (los que recogemos en las incidencias) y para la parte de seguridad y de auditoría con WPScan.
 
 ---
